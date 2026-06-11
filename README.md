@@ -1,5 +1,6 @@
 # 💫 About Me:
-I am currently working on STB testing<br>I am currently learning Selinium+ pytest framework<br>Reach out to me at bindupurushothama@gmail.com<br>check out my resume here<br><br>
+I am currently working on Software Testng[STB|Mobile|IPTV]<br>I am currently learning Selinium + pytest framework<br>Reach out to me at bindupurushothama@gmail.com<br>check out my resume here[Bindu_P_sofware_Tester.pdf](https://github.com/user-attachments/files/28847831/Bindu_P_sofware_Tester.pdf)
+<br><br>
 
 
 ## 🌐 Socials:
